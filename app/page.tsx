@@ -22,10 +22,10 @@ export default function Home() {
       <Features />
       <Comparison />
       <Integrations />
-      <SuccessStories />
+      {/* <SuccessStories /> */}
       <Reviews />
       <Team />
-      <Process />
+      {/* <Process /> */}
       <FAQ />
       <CTA />
     </main>

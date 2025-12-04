@@ -32,7 +32,7 @@ export default function Navbar() {
       <div className="flex items-center">
         <Link href="/" className="relative w-32 h-10">
           <Image
-            src="/logo.svg"
+            src="/logonew.jpeg"
             alt="Landio"
             fill
             className="object-contain"

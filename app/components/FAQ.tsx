@@ -11,24 +11,24 @@ interface FAQItem {
 
 const faqs: FAQItem[] = [
   {
-    question: "What types of processes can you automate?",
-    answer: "We specialize in automating repetitive workflows across operations, marketing, sales, and customer support using AI and custom logic."
+    question: "Is Supercharge.cx just another template or boilerplate?",
+    answer: "No. It's an opinionated, production-grade architecture with integrated security, caching, resilience, and observability — not just UI and basic auth."
   },
   {
-    question: "Do I need technical knowledge to use your service?",
-    answer: "Not at all. Our team handles the setup, integration, and optimization. You just focus on your goals — we'll automate the rest."
+    question: "Can I customize the stack?",
+    answer: "Absolutely. The architecture is modular by design. You can swap out components, services, or databases while keeping the core benefits of the structured foundation."
   },
   {
-    question: "Can you integrate with our existing tools?",
-    answer: "Yes! We support integrations with CRMs, project management tools, communication apps, and more — tailored to your stack."
+    question: "What tech stack does it use?",
+    answer: "We use industry-standard, modern technologies: Next.js 15 for the frontend, NestJS 11 for the backend, and fully typed interfaces between them."
   },
   {
-    question: "How long does implementation take?",
-    answer: "Most clients see their first automation live within 1–2 weeks, depending on complexity and the number of workflows."
+    question: "Is it suitable for non-technical founders?",
+    answer: "While the code is clean and well-documented, it is a professional dev tool. We recommend having at least one developer on your team to get the most out of it."
   },
   {
-    question: "Is your AI secure and compliant?",
-    answer: "Absolutely. We use enterprise-grade security practices and ensure compliance with major data privacy standards like GDPR."
+    question: "Does it handle scaling?",
+    answer: "Yes. The system is designed with dual gateways, caching strategies, and database optimization to handle growth from 10 users to 10,000 without a rewrite."
   }
 ];
 
@@ -66,12 +66,12 @@ export default function FAQ() {
               <div className="space-y-4">
                 <h3 className="text-xl text-white font-medium">Still Have Questions?</h3>
                 <p className="text-zinc-400 font-light leading-relaxed max-w-[280px] mx-auto">
-                  Still have questions? Feel free to get in touch with us today!
+                  Can't find the answer you're looking for? Reach out to our support team.
                 </p>
               </div>
 
               <button className="mt-2 inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 transition-colors group">
-                <span className="text-zinc-300 font-medium group-hover:text-white">Ask A Question</span>
+                <span className="text-zinc-300 font-medium group-hover:text-white">Contact Support</span>
                 <ArrowUpRight className="w-4 h-4 text-zinc-500 group-hover:text-white transition-colors" />
               </button>
             </div>
@@ -120,4 +120,3 @@ export default function FAQ() {
     </section>
   );
 }
-

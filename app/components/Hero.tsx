@@ -45,43 +45,49 @@ export default function Hero() {
               <span className="absolute h-full w-full rounded-full bg-blue-400 opacity-75 animate-ping" />
               <span className="relative h-1.5 w-1.5 rounded-full bg-blue-400 shadow-[0_0_8px_rgba(96,165,250,0.8)]" />
            </div>
-           NEW GEN AI AUTOMATION PARTNER
+           TRUSTED BY 1000+ FOUNDERS
         </div>
 
         {/* Headline */}
         <h1 className="mb-8 max-w-5xl text-5xl font-medium tracking-tight sm:text-6xl md:text-7xl lg:text-[5.5rem] leading-[1.1]">
-          <span className="bg-gradient-to-b from-zinc-200 to-zinc-500 bg-clip-text text-transparent">Automate Smarter. Grow</span>
+          <span className="bg-gradient-to-b from-zinc-200 to-zinc-500 bg-clip-text text-transparent">Build Enterprise-Grade</span>
           <br />
           <span className="bg-gradient-to-b from-white to-zinc-400 bg-clip-text text-transparent">
-            Faster. <span className="font-serif italic text-white">With AI.</span>
+            SaaS <span className="font-serif italic text-white">From Day One</span>
           </span>
         </h1>
 
         {/* Subheadline */}
         <p className="mb-12 max-w-lg text-lg text-zinc-400 sm:text-xl font-light tracking-wide">
-          AI Automation for Modern Businesses Made Simple
+          Supercharge.cx gives startups a production-ready architecture with enterprise security, speed, and reliability — so you can launch fast today and scale without rewrites tomorrow.
         </p>
 
         {/* CTA Button */}
-        <Link
-          href="#"
-          className="group relative flex items-center gap-3 rounded-full bg-zinc-900/40 px-8 py-4 text-sm font-medium text-white transition-all hover:bg-zinc-800/60 border border-white/10 hover:border-white/20 backdrop-blur-md overflow-hidden"
-        >
-          <span className="relative z-10">Book A Free Call</span>
-          <svg 
-            width="10" 
-            height="10" 
-            viewBox="0 0 12 12" 
-            fill="none" 
-            xmlns="http://www.w3.org/2000/svg" 
-            className="relative z-10 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+        <div className="flex flex-col sm:flex-row gap-4 items-center">
+          <Link
+            href="#"
+            className="group relative flex items-center gap-3 rounded-full bg-zinc-900/40 px-8 py-4 text-sm font-medium text-white transition-all hover:bg-zinc-800/60 border border-white/10 hover:border-white/20 backdrop-blur-md overflow-hidden"
           >
-             <path d="M1 11L11 1M11 1H3M11 1V9" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-          </svg>
+            <span className="relative z-10">Get Early Access</span>
+            <svg 
+              width="10" 
+              height="10" 
+              viewBox="0 0 12 12" 
+              fill="none" 
+              xmlns="http://www.w3.org/2000/svg" 
+              className="relative z-10 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+            >
+               <path d="M1 11L11 1M11 1H3M11 1V9" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+            </svg>
+            
+            {/* Gradient glow effect on hover */}
+            <div className="absolute inset-0 -z-10 bg-gradient-to-r from-transparent via-white/5 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100 translate-x-[-100%] group-hover:translate-x-[100%] transform" />
+          </Link>
           
-          {/* Gradient glow effect on hover */}
-          <div className="absolute inset-0 -z-10 bg-gradient-to-r from-transparent via-white/5 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100 translate-x-[-100%] group-hover:translate-x-[100%] transform" />
-        </Link>
+          <Link href="#" className="text-zinc-400 text-sm hover:text-white transition-colors underline underline-offset-4">
+            View Architecture Overview
+          </Link>
+        </div>
         
         {/* Social Icons - Absolute Bottom */}
          <div className="absolute bottom-16 left-1/2 -translate-x-1/2 flex items-center gap-12 pt-8 border-t border-white/5 w-full max-w-xs justify-center">
@@ -107,4 +113,3 @@ export default function Hero() {
     </section>
   );
 }
-

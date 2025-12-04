@@ -52,23 +52,23 @@ export default function CTA() {
         <div className="flex items-center gap-4 mb-8 text-gray-400">
           <div className="h-[1px] w-12 bg-gray-700" />
           <span className="text-sm uppercase tracking-wider font-light">
-            Reach out anytime
+            Enterprise Grade
           </span>
           <div className="h-[1px] w-12 bg-gray-700" />
         </div>
 
         {/* Main Heading */}
-        <h2 className="text-4xl md:text-6xl font-medium mb-4 max-w-4xl leading-tight">
-          Ready to Automate Smarter?
+        <h2 className="text-4xl md:text-6xl font-medium mb-4 max-w-5xl leading-tight">
+          Ready to Build a SaaS That
           <br />
           <span className="block mt-2">
-            Let's <span className="font-serif italic">Build Together</span>
+            <span className="font-serif italic">Won't Break at Scale?</span>
           </span>
         </h2>
 
         {/* Subheading */}
-        <p className="text-gray-400 mb-12 text-lg">
-          Schedule a Call and Begin Automating
+        <p className="text-gray-400 mb-12 text-lg max-w-2xl">
+          Use Supercharge.cx to launch with enterprise foundations, world-class performance, and serious security — without the complexity.
         </p>
 
         {/* CTA Button Area */}
@@ -83,7 +83,7 @@ export default function CTA() {
             href="#"
             className="relative flex items-center gap-2 bg-black border border-white/20 px-8 py-4 rounded-lg text-white hover:bg-white/5 transition-all duration-300"
           >
-            <span>Book A Free Call</span>
+            <span>Get Early Access</span>
             <ArrowUpRight className="w-4 h-4" />
           </Link>
         </div>
@@ -95,7 +95,6 @@ export default function CTA() {
             className="text-gray-400 hover:text-white transition-colors p-2 border border-transparent hover:border-white/10 rounded-full"
           >
             <span className="sr-only">X</span>
-            {/* SVG for X logo as it's not in older lucide versions standardly or preferred specific style */}
             <svg
               viewBox="0 0 24 24"
               fill="currentColor"
@@ -123,13 +122,12 @@ export default function CTA() {
 
         {/* Email */}
         <a
-          href="mailto:landio@support.com"
+          href="mailto:hello@supercharge.cx"
           className="text-gray-400 hover:text-white transition-colors text-sm"
         >
-          landio@support.com
+          hello@supercharge.cx
         </a>
       </div>
     </section>
   );
 }
-

@@ -7,52 +7,52 @@ const reviews = [
   {
     name: "Daniel Kim",
     role: "Operations Lead at Flowbyte",
-    image: "/cofounder.jpg", // Using placeholder, ideally would have specific images
-    quote: "Truly impressive. The AI assistant is fast, accurate, and blends into our daily ops without friction.",
+    image: "/cofounder.jpg", 
+    quote: "Your app feels instant. Dashboards load fast, data refreshes smoothly, and users stay engaged.",
   },
   {
     name: "Priya Mehra",
     role: "CTO at Brightstack Labs",
     image: "/cofounder.jpg",
-    quote: "Game-changer. Automation flows run flawlessly. Our team now focuses only on what really matters.",
+    quote: "Truly impressive. The architecture handles our spike traffic without a sweat. The 11-layer security gives us peace of mind.",
   },
   {
     name: "Elena Rodriguez",
     role: "Product Manager at Nexora",
     image: "/cofounder.jpg",
-    quote: "Smooth setup. Their system replaced three tools. We saw improvements in just the first week.",
+    quote: "Game-changer. We skipped 3 months of boilerplate setup and went straight to building core features.",
   },
   {
     name: "Marcus Thompson",
-    role: "Marketing Director at OrbitShift Director",
+    role: "Marketing Director at OrbitShift",
     image: "/cofounder.jpg",
-    quote: "Surprisingly simple. The AI adapts quickly. Our campaigns are now running 2x more efficiently.",
+    quote: "Surprisingly simple to extend. The modular design meant we didn't have to fight the framework to add custom logic.",
   },
   {
     name: "Sarah Wong",
     role: "Analytics Manager at Corelink",
     image: "/cofounder.jpg",
-    quote: "Huge time-saver. Data is better organized. The insights we get now are actionable and fast.",
+    quote: "Huge time-saver. The built-in observability and structured logging made debugging a breeze during our beta launch.",
   },
   {
     name: "Ravi Shah",
     role: "COO at PixelNest Solutions",
     image: "/cofounder.jpg",
-    quote: "Very intuitive. No fluff, just performance. Our internal processes finally feel under control.",
+    quote: "Very intuitive. No fluff, just performance. Our backend response times dropped to ~50ms immediately.",
   },
 ];
 
 const companies = [
-  "Opal",
-  "Dune",
-  "Oasis",
-  "Asterisk",
-  "Cooks",
-  "Opal",
-  "Dune",
-  "Oasis",
-  "Asterisk",
-  "Cooks",
+  "Enzap",
+  "Sparkle™",
+  "Lum Labs",
+  "Pulse",
+  "TechTide",
+  "Innovio",
+  "Enzap",
+  "Sparkle™",
+  "Lum Labs",
+  "Pulse",
 ];
 
 export default function Reviews() {
@@ -73,7 +73,7 @@ export default function Reviews() {
           </h2>
 
           <p className="text-zinc-400 text-lg font-light tracking-wide max-w-2xl mx-auto">
-            Hear from real users who achieved success with our automation
+            Hear from real founders who shipped faster with Supercharge.cx
           </p>
         </div>
 
@@ -86,9 +86,8 @@ export default function Reviews() {
             >
               <div className="flex items-center gap-3 mb-4">
                 <div className="relative w-10 h-10 rounded-lg overflow-hidden bg-zinc-800">
-                  {/* Ideally we use real images, but for now we use a colored placeholder if image fails or generic */}
                   <div className="absolute inset-0 bg-gradient-to-br from-zinc-700 to-zinc-800" />
-                 {/* Using Next.js Image if available, otherwise fallback */}
+                  {/* Placeholder for image */}
                 </div>
                 <div>
                   <h3 className="text-sm font-medium text-zinc-200">
@@ -138,4 +137,3 @@ export default function Reviews() {
     </section>
   );
 }
-

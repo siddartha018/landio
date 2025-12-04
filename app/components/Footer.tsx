@@ -10,7 +10,7 @@ export default function Footer() {
           <div className="mb-6 md:mb-0">
             <Link href="/" className="flex items-center gap-2">
               <Image
-                src="/logo.svg"
+                src="/logonew.jpeg"
                 alt="Landio"
                 width={120}
                 height={40}
